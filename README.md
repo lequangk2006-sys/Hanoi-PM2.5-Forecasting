@@ -78,7 +78,4 @@ The findings suggest that additional predictors can improve forecasting performa
 
 ## Author
 
-[Your Name]
-
-Faculty of Data Science and Artificial Intelligence  
-National Economics University
+Le Quang
